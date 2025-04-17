@@ -1,6 +1,6 @@
 # Paso a Paso para Generar Material Criptográfico con Fabric-CA en Fabric 3.x
 
-Basado en tu arquitectura propuesta, aquí tienes el proceso completo para generar el material criptográfico usando Fabric-CA:
+Basado en la arquitectura propuesta, este es el proceso completo para generar el material criptográfico usando Fabric-CA:
 
 ## 1. Preparación del Entorno
 
